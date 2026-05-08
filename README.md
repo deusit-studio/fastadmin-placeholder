@@ -221,13 +221,13 @@ A: 在后台界面中，可以使用批量生成功能，一次配置生成多�
 
 ## 特别鸣谢
 
-Fastadmin：https://www.fastadmin.net/
+Fastadmin：https://www.fastadmin.net
 
 ThinkPHP：https://www.thinkphp.cn
 
 jQuery：https://jquery.com
 
-Layui: https://layui.dev/
+Layui: https://layui.dev
 
 ## 联系方式
 
