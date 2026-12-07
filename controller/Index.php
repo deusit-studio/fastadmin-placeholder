@@ -135,7 +135,7 @@ class Index extends Controller
     private function parseUrlParams()
     {
         // 获取GET请求参数
-        $result = $this->request->only(['width', 'height', 'format', 'text', 'bgcolor', 'fcolor', 'textcolor', 'grayscale', 'blur'], 'get');
+        $result = $this->request->only(['width', 'height', 'format', 'text', 'bgcolor', 'fcolor', 'textcolor', 'grayscale', 'blur', 'image_url'], 'get');
         if(isset($result['fcolor']) && !isset($result['textcolor'])) $result['textcolor'] = $result['fcolor'];
         if(isset($result['format'])) $result['format'] = strtolower($result['format']);
         return $result;

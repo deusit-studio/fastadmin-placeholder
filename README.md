@@ -17,6 +17,7 @@
 - ✅ **图片预览**：实时预览生成效果
 - ✅ **历史记录**：保存最近使用的配置
 - ✅ **多种复制格式**：支持直接链接、Markdown、HTML、BBCode 格式
+- ❌ **网页截图**（未完成）：计划支持输入网址，生成该网页的整页截图占位图
 
 ## 系统要求
 
@@ -99,7 +100,7 @@ http://yourdomain.com/addons/placeholder/index/image/[width]x[height].[format]?[
 | `text` | 自定义文字 | 显示尺寸 |
 | `grayscale` | 是否灰度 (1/0) | 0 |
 | `blur` | 模糊程度 (0-100) | 0 |
-| `image_url` | 远程图片地址 | - |
+| `image_url` | 远程图片背景地址 | - |
 
 **使用示例：**
 

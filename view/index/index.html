@@ -135,6 +135,16 @@
                             </div>
                         </div>
                         
+                        <!-- 背景图片设置 -->
+                        {if $config.remote_allow}
+                        <div class="layui-form-item">
+                            <label class="layui-form-label">背景图</label>
+                            <div class="layui-input-block">
+                                <input type="text" name="image_url" class="layui-input" placeholder="图片网址，留空为纯色背景">
+                            </div>
+                        </div>
+                        {/if}
+
                         <!-- 文字设置 -->
                         <div class="layui-form-item">
                             <label class="layui-form-label">文字</label>
@@ -467,7 +477,7 @@
             
             // 比较两个配置是否相同
             function compareConfig(config1, config2) {
-                let keys = ['width', 'height', 'bgcolor', 'textcolor', 'text', 'format', 'grayscale', 'blur'];
+                let keys = ['width', 'height', 'bgcolor', 'textcolor', 'text', 'format', 'grayscale', 'blur', 'image_url'];
                 for (let i = 0; i < keys.length; i++) {
                     let key = keys[i];
                     if (config1[key] != config2[key]) {
